@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.1 (2026-12-20)
+
+**Fixed**
+- GitHub repositories using SHA-256 object IDs can now download history and sync files, including encrypted repository markers.
+
 ## 1.8.0 (2026-10-15)
 
 **New**

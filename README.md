@@ -43,7 +43,7 @@ On a phone (Android, end-to-end encrypted vault):
 
 - **Community plugins:** in Obsidian, open Settings → Community plugins → Browse, search for **Vault Sync for Git**, then install and enable it.
 - **Manual:** download `main.js`, `manifest.json` and `styles.css` from the latest [release](https://github.com/x-o-r-r-o/vault-sync-git/releases/latest) into `<vault>/.obsidian/plugins/vault-sync-git/`, then enable the plugin under Community plugins.
-- **BRAT:** in the BRAT plugin, add `x-o-r-r-o/vault-sync-git` to get new releases on each device.
+- **BRAT:** in the BRAT plugin, add `x-o-r-r-o/vault-sync-git` to get new releases on each device. To install this fork's SHA-256 support, add `greykaizen/vault-sync-git`.
 
 ## Quick start
 
