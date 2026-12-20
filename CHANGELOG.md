@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.3 (2026-12-20)
+
+**Fixed**
+- Status no longer lists files created and deleted before syncing as pending. Deletions of files in the sync baseline remain pending.
+
 ## 1.8.2 (2026-12-20)
 
 **New**
