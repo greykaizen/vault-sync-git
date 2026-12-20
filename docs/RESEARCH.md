@@ -76,7 +76,7 @@ Full comparison of settings, commands and views; sources: its `src/constants.ts`
 
 **What doesn't fit (needs a git working copy):** staging, amend, squash, rebase, merge strategies, remotes, submodules, raw git commands, custom git binary, SSH, and plain git servers without a supported API.
 
-**Where we are ahead:** no git engine on the phone (its README calls mobile "highly unstable": crashes and out-of-memory on clone and pull, no SSH, no LFS on mobile), automatic line and structure-aware merging that never stops the sync, one atomic commit per sync with retries, end-to-end encryption including file names, token-free sign-in, per-device scope and attachments on demand, settings-folder sync per plugin, shared folders with pull-request conflicts, backup mirror, timeline restore and recover deleted, setup link / QR and wizard, eight languages (it is English only).
+**Where we are ahead:** no git engine on the phone (its README calls mobile "highly unstable": crashes and out-of-memory on clone and pull, no SSH, no LFS on mobile), automatic line and structure-aware merging that never stops the sync, one atomic commit per sync with retries, end-to-end encryption including file names, token-free sign-in, per-device scope and attachments on demand, settings-folder sync per plugin, shared folders with pull-request conflicts, backup mirror, timeline restore and recover deleted, setup link / QR and wizard, nine languages (it is English only).
 
 **Its top user pain points we already solve:** mobile freezes and crashes (#572, #654, #694, #57, #69), conflicts and data loss on mobile (#340, #803, #558), multiple repositories (#773, #703), LFS on mobile (#608), translations (#1071), force pull (#702), SSH and credential trouble (#42, #742, #959).
 

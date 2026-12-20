@@ -1,6 +1,6 @@
 {
   "name": "vault-sync-git",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "description": "Obsidian plugin: sync and back up a vault with GitHub, GitLab, Codeberg, Gitea, Forgejo or Bitbucket on desktop and mobile",
   "author": "Fadi",
   "homepage": "https://github.com/x-o-r-r-o/vault-sync-git#readme",

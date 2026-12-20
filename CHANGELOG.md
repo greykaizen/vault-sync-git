@@ -1,6 +1,9 @@
 # Changelog
 
-## Unreleased
+## 1.8.2 (2026-12-20)
+
+**New**
+- Complete Russian localization of the plugin interface.
 
 **Fixed**
 - Gitea / Forgejo servers that reject old Chromium User-Agents (for example [Codefloe](https://codefloe.com/) "Browser update required" 403) now work: API and Git LFS requests keep Obsidian's runtime version but advertise a Chromium version the server accepts.
